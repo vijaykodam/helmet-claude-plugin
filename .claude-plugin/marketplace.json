@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Claude Code plugin for the Helmet library CLI",
-    "version": "0.3.1",
+    "version": "0.3.2",
     "license": "MIT"
   },
   "plugins": [
@@ -15,7 +15,9 @@
       "description": "Manage Helmet (Helsinki capital region) library accounts from Claude Code — loans, holds, fines, catalog search, multi-profile family fan-out. Requires @helmet-ai/helmet on PATH.",
       "source": "./",
       "strict": false,
-      "skills": ["./skills/helmet"],
+      "skills": [
+        "./skills/helmet"
+      ],
       "homepage": "https://github.com/vijaykodam/helmet"
     }
   ]

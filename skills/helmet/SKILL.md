@@ -1,7 +1,9 @@
 ---
 name: helmet
-version: 0.3.1
-description: Manage your Helmet library accounts (Helsinki capital region) from an AI agent — renew loans, place and cancel holds, view fines, and search the catalog across one card or a whole family at once.
+version: 0.3.2
+description: "Manage your Helmet library accounts (Helsinki capital region) from an\
+  \ AI agent \u2014 renew loans, place and cancel holds, view fines, and search the\
+  \ catalog across one card or a whole family at once."
 ---
 
 # Helmet Library Skill
